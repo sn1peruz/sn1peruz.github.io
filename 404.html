@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>404 — TURSUNOV</title>
+  <link rel="icon" href="/icon.svg">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#000 url(/terrain.webp) no-repeat center bottom/cover;color:#fff;
+      min-height:100svh;display:grid;place-items:center;text-align:center;font-family:Arial,sans-serif}
+    main{padding:32px 5vw 13vh}
+    h1{font-size:clamp(85px,17vw,236px);line-height:1;margin:20px 0;letter-spacing:-.08em}
+    p{font-size:clamp(19px,2.3vw,32px);letter-spacing:-.04em}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+    a{color:white;text-decoration:none;border:1px solid #888;border-radius:40px;padding:14px 22px;background:#000b}
+    a:hover,a:focus-visible{color:black;background:white}
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/icon.svg" width="54" height="54" alt="Tursunov">
+    <h1>404</h1>
+    <p>Page not found</p>
+    <nav><a href="/">Home</a><a lang="uz" href="/uz.html">Bosh sahifa</a><a lang="ru" href="/ru.html">Главная</a></nav>
+  </main>
+  <script>
+    try {
+      const lang=localStorage.getItem("portfolio-lang")||navigator.language.slice(0,2);
+      if(lang==="ru"||lang==="uz"){
+        document.documentElement.lang=lang;
+        document.querySelector("p").textContent=lang==="ru"?"Страница не найдена":"Sahifa topilmadi";
+      }
+    } catch {}
+  </script>
+</body>
+</html>
